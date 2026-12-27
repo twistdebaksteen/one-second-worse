@@ -1,0 +1,8 @@
+body{margin:0;background:#ffd21f;color:#111;font:18px/1.55 system-ui,sans-serif}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;padding:16px 24px;border-bottom:4px solid #111}
+nav a:first-child{font-weight:800;margin-right:auto}
+a{color:inherit}
+main{max-width:680px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:clamp(2.4rem,9vw,4.5rem);line-height:1;margin:0 0 20px;font-weight:900}
+h2{font-size:1.35rem;margin:36px 0 8px}
+.big{font-size:1.5rem;font-weight:700;line-height:1.3}
